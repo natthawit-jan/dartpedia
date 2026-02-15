@@ -1,0 +1,40 @@
+# Dart / Flutter
+.dart_tool/
+.packages
+.pub/
+build/
+
+
+# logs folder and files in logs folder
+logs/
+# Generated files
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+
+# IDE - VS Code
+.vscode/
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+
+# Pub (for apps keep, for packages remove this line)
+pubspec.lock
+
+# Environment files
+.env
+.env.*
+
+# Temporary files
+*.tmp
+*.swp
